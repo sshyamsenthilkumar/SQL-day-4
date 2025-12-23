@@ -1,0 +1,25 @@
+1, Write a select query to display student details whose mark is greater than 50 and belongs to CSE department.
+
+
+SELECT * → retrieves all student details
+
+marks > 50 → filters students with marks greater than 50
+
+department = 'CSE' → filters students belonging to the CSE department
+
+AND → ensures both conditions are satisfied
+
+________________ X __________________
+
+2, Write a select query to display employee details whose salary with in the range of 20,000 to 40,000
+
+SELECT *
+Retrieves all columns (employee id, name, department, salary, etc.) from the table.
+FROM employees
+Specifies the table name (employees) from which data is fetched.
+WHERE salary BETWEEN 20000 AND 40000
+Filters employees whose salary is within the given range.
+BETWEEN is inclusive, meaning:
+Salary equal to 20,000 is included
+Salary equal to 40,000 is included
+
